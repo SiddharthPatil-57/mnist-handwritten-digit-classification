@@ -1,0 +1,11 @@
+torch
+torchvision
+matplotlib
+numpy
+pandas
+scikit-learn
+mlxtend
+torchmetrics
+tqdm
+jupyter
+ipywidgets
